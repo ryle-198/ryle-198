@@ -26,13 +26,12 @@ I'm a third-year ICT Application Development student at CPUT with a passion for 
 ### 🧰 Tools
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,figma)
 
-## 📊 GitHub Stats
+<br/>
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ryle-198&layout=compact&langs_count=8&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=8b8fce&text_color=c9d1d9&icon_color=8b8fce" />
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=ryle-198&theme=tokyonight&hide_border=true&background=0D1117&ring=8b8fce&fire=f97316&currStreakLabel=8b8fce&sideLabels=8b8fce&dates=6e7681" />
+## 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=ryle-198&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ryle-198&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ryle-198&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
 
